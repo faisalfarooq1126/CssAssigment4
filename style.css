@@ -1,0 +1,399 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.container{
+    background-color:blue;
+    color: black;
+    padding: px;
+    padding-left: 15%;
+}
+li{
+    display: inline;
+    padding: 10px;
+}
+.list1{
+    padding-left: 15%;
+}
+.navbar{
+    border: 2px solid black;
+    background-color: black;
+    height: 500px;
+    width : 10%;
+    position: fixed;
+    left: 0%;
+    margin-top: 5%;
+}
+.navbar1{
+    border: 2px solid black;
+    background-color: black;
+    height: 500px;
+    width : 10%;
+    position: fixed;
+    right: 0%;
+    margin-top: 5%;
+}
+.navbar2{
+    border: 2px solid bisque;
+    background-color: whitesmoke;
+    margin-top: 5%;
+    height: 1700px;                                                          
+     
+}
+.navbar2 img{
+    width: 35%;
+    height: 50%;
+    margin-top: 30px;
+    border-radius: 5%;
+     position: absolute;
+     left: 20%;
+    transition: transform 0.5s ease; 
+}
+.navbar2 img:hover{
+       transform: translateY(-10px);
+
+}
+.text-content  h1:hover{
+    transform: translateY(-10px );
+}
+ 
+div h1{
+    border: 2px solid green;
+    background-color: green;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    width: 35%;
+    height: 20%;
+    font-size: 20px;
+    position: absolute;
+    margin-top: 25%;
+    left: 20%;
+    transition: transform 0.5s ease;
+}
+div p{
+    color: black;
+    font-size: medium;
+    position: absolute;
+    top: 80%;
+    left: 20%;
+    right: 43%;
+    transition: transform 0.5s ease;
+}
+.navbar3 img{
+    width: 20%;
+    height: 32%;
+    position: absolute;
+    left: 57%;
+    bottom: 40%;
+    padding-top: 80px;
+    border-radius: 5%;
+       
+}
+div h2{
+    border: 2px solid orangered;
+    background-color: orangered;
+    color:wheat;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    width: 20%;
+    height: 10%;
+    font-size: 24px;
+    position: absolute;
+    bottom: 34%;
+    left: 57%;
+    text-align: center;
+}
+.navbar4 img{
+    height: 26%;
+    width: 10%;
+    position: absolute;
+    bottom: 0%;
+    top: 68%;
+    left: 57%;
+    padding-right: 10%;
+}
+div h3{
+      border: 2px solid palevioletred;
+      background-color: palevioletred;
+      color: white;
+      width: 10%;
+      height: 24%;
+      position: absolute;
+      top: 68%;
+      left: 67%;
+      padding: 10px 10px 0px 10px;
+      text-align: center;
+      font-size: 20px;
+}
+.navbar5 img{
+         width: 20%;
+        position: absolute;
+        top: 570px;
+        left: 20%;
+}
+div h4{
+    color: 2px solid yellow;
+    background-color: yellow;
+    color: azure;
+    width: 20%;
+    height: 10%;
+  position: absolute;
+    top: 119%;
+    left: 20%;
+    text-align: center;
+    font-size: 23px;
+   
+}
+.navbar6 img{
+    width: 20%;
+    position: absolute;
+    top: 571px;
+    left:41% ;
+}
+div h5{
+    color: 2px solid black;
+    background-color: black;
+    color: white;
+    width: 20%;
+    height: 10%;
+    position: absolute;
+    top: 119%;
+    left: 41%;
+    text-align: center;
+    font-size: 22px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+.navbar7 img{
+    width: 17%;
+    height: 25%;
+    position: absolute;
+    top: 560px;
+    left: 62%;
+}
+div h6{
+    border: 2px solig rgb(70, 70, 98);
+    background-color: rgb(60, 60, 182);
+    color: white;
+    width: 17%;
+    height: 10%;
+    position: absolute;
+    top: 119%;
+    left: 62%;
+    font-size: 19px;
+
+
+}
+.navbar8 img{
+    border: 2px solid black;
+    background-color: black;
+    color: brown;
+    position: absolute;
+    height: 40%;
+    width: 18%;
+    top: 139% ;
+    left: 11%;
+}
+.a img{
+    height: 33%;
+    width: 13%;
+    border: 20px solid black;
+    background-color: black;
+    color: white;
+     position: absolute;
+     top: 140%;
+     left: 31%;
+}
+.b img{
+    height: 33%;
+    width: 14%;
+    border: 20px solid black;
+    background-color: black;
+    color: white;
+     position: absolute;
+     top: 140%;
+     left: 48%;
+}
+.c img{
+    height: 33%;
+    width: 14%;
+    border: 20px solid black;
+    background-color: black;
+    color: white;
+     position: absolute;
+     top: 140%;
+     left: 67%;
+}
+.navbar9 img{
+    width: 23%;
+    height: 20%;
+    position: absolute;
+    top: 190%;
+    left: 15%;
+}
+div h7{
+border: 2px solid black;
+background-color: black;
+height: 30%;
+width: 23%;
+color: white;
+position: absolute;
+top: 210%;
+left: 15%;
+}
+.d p{
+    font-size: 15px;
+    position: absolute;
+    top: 220%;
+    color: whitesmoke;
+    left: 17%;
+    right: 62%;
+}
+.navbar10 img{
+    width: 20%;
+    height: 25%;
+    position: absolute;
+    top: 185%;
+    left: 40%;
+}
+div h8{
+    border: 2px solid blue;
+    background-color: blue;
+    height: 20%;
+    width: 20%;
+    color: white;
+    position: absolute;
+    top: 210%;
+    left: 40%;
+    font-size: 25px;
+}
+.e p{
+    color: rgb(184, 150, 150);
+    position: absolute;
+    top: 220%;
+    left: 40%;
+}
+.navbar11 img {
+    height: 30%;
+    width: 20%;
+    position: absolute;
+    top: 190%;
+    left: 62%;
+}
+div h9{
+    border: 2px solid green;
+    background-color: green;
+    color: beige;
+    position: absolute;
+    top: 220%;
+    left: 62%;
+    height: 20%;
+    width: 20%;
+
+}
+.f p{
+    color: black;
+    position: absolute;
+    top: 228%;
+    left: 63%;
+    right: 20%;
+}
+.navbar12 img{
+    height: 30%;
+    width: 20%;
+    position: absolute;
+    top: 242%;
+    left: 17%;
+}
+div h10{
+    border: 2px solid palevioletred;
+    background-color: blueviolet;
+    color: white;
+    height: 23%;
+    width: 20%;
+    position: absolute;
+    top: 272%;
+    left: 17%;
+
+}
+.g p{
+    position: absolute;
+    top: 280%;
+    right: 62%;
+    left: 18%;
+}
+.navbar13 img{
+    height: 30%;
+    width: 20%;
+    position: absolute;
+    top: 255%;
+    left: 40%;
+}
+div h11{
+    border: 2px solid orangered;
+    background-color: orangered;
+    color: white;
+    height: 24%;
+    width: 20%;
+    position: absolute;
+    top: 285%;
+    left: 40%;
+    font-size: 25px;
+}
+.h p{
+    position: absolute;
+    top: 295%;
+    left: 41%;
+}
+.navbar14 img{
+    height: 30%;
+    width: 20%;
+    position: absolute;
+    top: 245%;
+    left: 62%;
+}
+.i h12{
+      border: 2px solid palevioletred;
+      background-color: palevioletred;
+      color: white;
+      height: 30%;
+      width: 20%;
+      position: absolute;
+      top: 275%;
+      left: 62%;
+      font-size: 20px;
+}
+.i p{
+    position: absolute;
+    top: 284%;
+    right: 20%;
+    left: 63%;
+    font-size: medium;
+}
+.box{
+    border: 2px solid black;
+    background-color :black;
+    height: 400px;
+
+}
+.box label{
+    position: absolute;
+    left: 20%;
+    margin-top: 4%;
+    color: white;
+}
+.box input{
+    border: 2px solid black;
+    width: 25%;
+    position: absolute;
+    left: 20%;
+    margin-top: 6%;
+}
+.box select{
+    position: absolute;
+    left: 20%;
+    margin-top: 9%;
+    height: 6%;
+    border-radius: 5%;
+
+}
